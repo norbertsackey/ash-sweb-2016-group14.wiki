@@ -1,1 +1,16 @@
-Welcome to the ash-sweb-2016-group14 wiki!
+
+<h2>Welcome to the Lab Inventory Application Wiki Page<h2>
+
+This project Wiki contains directions for interested developers on how to reuse components of the php code written for a lab inventory system. There are several classes and functions which may be of use and could be utilized by developers creating a similar application. 
+
+The Wiki pages are organized according to classes and features to help quickly identify sections that are relevant to specific developers.
+
+ 
+
+
+
+
+
+
+
+
