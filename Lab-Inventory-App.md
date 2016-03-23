@@ -18,4 +18,4 @@ of the Booking class as such:
 >where:  
         > EquipID unique ID of equipment by a user
 	> labID unique ID of lab where equipment is stored
-	> studID unique ID of the student who booked equipment>
+	> studID unique ID of the student who booked equipment
