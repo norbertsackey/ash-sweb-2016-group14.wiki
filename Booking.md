@@ -1,7 +1,7 @@
 This page documents the Booking class
 
 
-##Booking Class
+###Booking Class
 
 >The class can be imported into any php code by providing the path to access 
 the booking.php file within the src subfolder, eg:
