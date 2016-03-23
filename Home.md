@@ -1,5 +1,5 @@
 
-<h2>Welcome to the Lab Inventory Application Wiki Page<h2>
+<h3>Welcome to the Lab Inventory Application Wiki Page!<h3>
 
 This project Wiki contains directions for interested developers on how to reuse components of the php code written for a lab inventory system. There are several classes and functions which may be of use and could be utilized by developers creating a similar application. 
 
