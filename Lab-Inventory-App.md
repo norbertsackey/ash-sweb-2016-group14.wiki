@@ -13,8 +13,9 @@ the booking.php file within the src subfolder, eg:
 
 >This newly created $newBooking object can then be used to add new bookings by calling the addBooking() function 
 of the Booking class as such:
->$newBooking->addBooking(($EquipID,$labID, $studID);>
+>$newBooking->addBooking(($EquipID,$labID, $studID);
 
->where:   EquipID unique ID of equipment by a user
+>where:  
+        > EquipID unique ID of equipment by a user
 	> labID unique ID of lab where equipment is stored
 	> studID unique ID of the student who booked equipment>
