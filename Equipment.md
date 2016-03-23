@@ -8,7 +8,7 @@ the Equipment.php file within the src subfolder, eg:
 
 >include_once('src_folder_path/Equipment.php');
 
->once imported, a new booking object can be instantiated using the default constructor, eg:
+>once imported, a new Equipment object can be instantiated using the default constructor, eg:
 >$newEquipment = Equipement();
 
 >This newly created $newEquipment object can then be used to add new lab Equipmeent or tools by calling the addEquipment() function of the Equipment class as such:
