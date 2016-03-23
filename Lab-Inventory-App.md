@@ -16,6 +16,6 @@ of the Booking class as such:
 >$newBooking->addBooking(($EquipID,$labID, $studID);
  
 >where
-* EquipID unique ID of equipment by a user
-* 	labID unique ID of lab where equipment is stored
-* 	studID unique ID of the student who booked equipment
+* EquipID is the unique ID of equipment by a user
+* labID is the unique ID of lab where equipment is stored
+* studID is the unique ID of the student who booked equipment
