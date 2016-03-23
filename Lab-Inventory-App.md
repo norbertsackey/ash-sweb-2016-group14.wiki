@@ -15,6 +15,6 @@ the booking.php file within the src subfolder, eg:
 of the Booking class as such:
 >$newBooking->addBooking(($EquipID,$labID, $studID);>
 
->where:   *EquipID unique ID of equipment by a user
-	> *labID unique ID of lab where equipment is stored
-	> *studID unique ID of the student who booked equipment>
+>where:   EquipID unique ID of equipment by a user
+	> labID unique ID of lab where equipment is stored
+	> studID unique ID of the student who booked equipment>
