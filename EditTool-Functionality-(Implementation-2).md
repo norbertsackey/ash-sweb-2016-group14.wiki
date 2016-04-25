@@ -2,8 +2,8 @@
 The edit tool functionality has been implemented using ajax.
 
 # Login Page
-Username: kwameod
-Password: 123
+* Username: kwameod
+* Password: 123
 
 # How to use the edit tool functionality
 You can edit information pertaining to a tool in a few simple steps. Note that you can edit specific information at a time (Equipment name, Equipment description, Equipment Category etc), by simply following these steps:
