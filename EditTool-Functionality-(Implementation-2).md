@@ -12,3 +12,5 @@ You can edit information pertaining to a tool in a few simple steps. Note that y
 * Edit the information in the cell and click the "save" button
 
 By following the steps stated above, you can successfully edit information regarding a tool. This information is updated in the database once you save your changes.
+
+Hover over your username to display the logout button. Click "logout".
