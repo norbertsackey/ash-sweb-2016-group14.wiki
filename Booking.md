@@ -23,7 +23,7 @@ of the Booking class as such:
 * studID is the unique ID of the student who booked equipment
 
 
-An object of the Booking class can also be used to unreserve/release an equipment that has already being booked
+>An object of the Booking class can also be used to unreserve/release an equipment that has already being booked
 by calling the unbookEquipment function, eg:
 $obj->unbookEquipment($Equip_ID, $Booking_ID)
 
