@@ -13,14 +13,14 @@ the booking.php file within the src subfolder, eg:
 
 >This newly created booking object, $obj , can then be used to add new bookings by calling the addBooking() function 
 of the Booking class as such:
->$obj->addBooking(($EquipID,$labID, $studID);
+>$obj->addBooking(($Equip_ID,$lab_ID, $stud_ID);
 
 
  
 >where
-* EquipID is the unique ID of equipment by a user
-* labID is the unique ID of lab where equipment is stored
-* studID is the unique ID of the student who booked equipment
+* $Equip_ID is the unique ID of an equipment
+* $lab_ID is the unique ID of lab where equipment is stored
+* $stud_ID is the unique ID of the student who booked equipment
 
 
 >An object of the Booking class can also be used to unreserve/release an equipment that has already being booked
@@ -28,5 +28,5 @@ by calling the unbookEquipment function, eg:
 $obj->unbookEquipment($Equip_ID, $Booking_ID)
 
 >where
-* $Equip_ID is the unique ID of equipment by a user
+* $Equip_ID is the unique ID of an equipment
 * $Booking_ID is the unique ID of a previous booking
