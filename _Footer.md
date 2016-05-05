@@ -1,1 +1,1 @@
-![](http://www.modny73.com/wp-content/uploads/2012/06/login-06.jpg)
+http://www.viveklaboratories.com/img/abt/064019.jpg
